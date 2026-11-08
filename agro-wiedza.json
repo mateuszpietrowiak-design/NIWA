@@ -1,110 +1,114 @@
 {
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-11-08",
   "weekEmpty": false,
-  "note": "Przegląd nie zastępuje indywidualnej oceny gospodarstwa, badań gleby ani bieżących konsultacji z doradcą ARiMR lub PIORiN.",
+  "note": "Przegląd nie zastępuje indywidualnej lustracji pól, badań gleby ani doradztwa lokalnego.",
   "headlines": [
     {
       "grade": "A",
-      "text": "Do 3 listopada 2026 r. trwa nabór ARiMR na inwestycje OZE i efektywność energetyczną w gospodarstwach, z dofinansowaniem do 65% kosztów i limitami do 1,7 mln zł.",
-      "source": "ARiMR"
+      "text": "Do 9 listopada 2026 r. należy przekazać do ARiMR potwierdzenie wykonania praktyk nawożenia naturalnego w ekoschemacie Rolnictwo węglowe (zdjęcia geotagowane lub oświadczenie).",
+      "source": "ARiMR / doniesienia branżowe"
     },
     {
       "grade": "A",
-      "text": "Do 9 listopada 2026 r. należy przekazać do ARiMR dokumenty potwierdzające praktyki ekoschematu związane z nawożeniem naturalnym, by nie stracić płatności.",
-      "source": "ARiMR"
+      "text": "Sprzedaż wybranych środków z flufenacetem przedłużona do 10 listopada 2026 r., stosowanie zapasów do 10 grudnia 2026 r. – ostatnia jesień z tą substancją w zbożach.",
+      "source": "MRiRW / WIORIN"
     },
     {
       "grade": "B",
-      "text": "Fosforan amonu DAP podrożał o ok. 180 zł/t pod koniec października, osiągając średnio ponad 4200-4400 zł/t, przy ograniczonej dostępności.",
-      "source": "Farmer.pl"
+      "text": "Ceny nawozów azotowych i NPK pozostają wysokie – saletra amonowa średnio ponad 2200 zł/t, Polifoska 6 powyżej 2800-3100 zł/t.",
+      "source": "raporty rynkowe"
     },
     {
       "grade": "B",
-      "text": "Od 27 października 2026 r. przedłużono do 2031 r. obniżone opłaty PIORiN za badania bulw ziemniaka innych niż sadzeniaki.",
-      "source": "MRiRW/PIORiN"
+      "text": "Ceny skupu pszenicy konsumpcyjnej w okolicach 850-990 zł/t, rzepaku 2200-2500 zł/t – względna stabilizacja z lekkimi wahaniami.",
+      "source": "notowania rynkowe"
     },
     {
       "grade": "C",
-      "text": "Ceny skupu zbóż i rzepaku na koniec października stabilne: pszenica konsumpcyjna średnio ok. 936 zł/t, rzepak ok. 2380 zł/t, kukurydza ok. 937 zł/t.",
-      "source": "CenyRolnicze.pl"
+      "text": "PIORiN uczestniczy w międzynarodowych warsztatach nt. nielegalnych środków ochrony roślin (5-6 listopada 2026).",
+      "source": "PIORiN"
     }
   ],
   "fertilization": [
     {
-      "text": "Wzrost cen DAP o 180 zł/t w drugiej połowie października może wpłynąć na plany nawożenia fosforowego przed siewami ozimin lub wiosną.",
-      "source": "Farmer.pl"
+      "text": "Wysokie ceny nawozów skłaniają do precyzyjnego dawkowania na podstawie aktualnych potrzeb; unikać zakupów spekulacyjnych bez analizy."
+    },
+    {
+      "text": "Przy ekoschematach pilnować dokumentacji zastosowania nawozów naturalnych płynnych metodami innymi niż rozbryzgowe oraz wymieszania obornika."
     }
   ],
-  "soil": [],
+  "soil": [
+    {
+      "text": "IUNG-PIB kontynuuje monitoring suszy; wcześniejsze raporty wskazywały zagrożenie m.in. dla kukurydzy na Dolnym Śląsku – obserwować wilgotność gleby przed zimą."
+    }
+  ],
   "protection": [
     {
-      "text": "Przedłużenie preferencyjnych stawek PIORiN za badania ziemniaków do 2031 r. obniża koszty diagnostyki bakteriozy pierścieniowej i śluzaka.",
-      "source": "MRiRW"
+      "text": "Flufenacet: sprzedaż części preparatów do 10.11.2026, stosowanie i utylizacja do 10.12.2026 – sprawdzić zapasy i etykiety przed ewentualnymi zabiegami w oziminach."
+    },
+    {
+      "text": "Unikać nielegalnych środków ochrony roślin – PIORiN intensyfikuje działania w tym zakresie."
     }
   ],
   "subsidies": [
     {
-      "text": "Nabór na OZE i efektywność energetyczną (biogazownie, fotowoltaika, pompy ciepła) trwa do 3 listopada 2026 r. wyłącznie przez Portal Rolnika.",
-      "source": "ARiMR"
+      "text": "Termin 9 listopada na dokumenty ekoschematów nawozowych; w niektórych przypadkach (warunki pogodowe) możliwe do 30 listopada."
     },
     {
-      "text": "Dokumentację ekoschematów nawożenia naturalnego (wymieszanie obornika, aplikacja doglebowa) złożyć do 9 listopada 2026 r., max 14 dni od zabiegu.",
-      "source": "ARiMR"
+      "text": "ARiMR wypłaciła już znaczną część zaliczek płatności bezpośrednich i obszarowych za 2026 r."
     }
   ],
   "tech": [],
   "economy": [
     {
-      "text": "Pod koniec października ceny skupu pszenicy konsumpcyjnej wahały się 880-1040 zł/t (średnio 936), rzepaku 2200-2470 zł/t, kukurydzy suchej 890-1020 zł/t.",
-      "source": "CenyRolnicze.pl"
+      "text": "Nawozy drogie – saletra i NPK na wysokich poziomach, co wpływa na koszty wiosennego nawożenia ozimin i jarych."
     },
     {
-      "text": "Ceny nawozów fosforowych rosną, sól potasowa stabilna ok. 1860 zł/t od czerwca.",
-      "source": "Farmer.pl"
+      "text": "Rzepak i zboża utrzymują relatywnie dobre ceny skupu w porównaniu do kosztów produkcji."
     }
   ],
   "doNow": [
     {
-      "text": "Sprawdź i złóż dokumenty ekoschematów nawożenia do ARiMR przed 9 listopada 2026 r."
+      "text": "Jeśli realizowano praktyki ekoschematu z nawozami naturalnymi – przekazać dokumentację do ARiMR najpóźniej 9 listopada."
     },
     {
-      "text": "Rozważ złożenie wniosku o wsparcie OZE do 3 listopada 2026 r., jeśli planujesz fotowoltaikę lub biogazownię."
+      "text": "Sprawdzić stany magazynowe środków z flufenacetem i zaplanować ewentualne użycie lub utylizację przed terminami."
     },
     {
-      "text": "Monitoruj lokalne ceny nawozów DAP przed zakupami na sezon."
+      "text": "Ocenić stan ozimin (pszenica, żyto, pszenżyto, rzepak) i ewentualne potrzeby poprawkowych zabiegów jesiennych."
     }
   ],
   "watch": [
     {
-      "text": "Dalsze zmiany cen nawozów azotowych i fosforowych oraz dostępność Polidapu."
+      "text": "Dalsze wycofywania substancji czynnych (m.in. dyskusje o diflufenikanie, prosulfokarbie) i dostępność alternatyw na 2027."
     },
     {
-      "text": "Ewentualne komunikaty ARiMR o przedłużeniach naborów lub warunkach pogodowych dla ekoschematów."
+      "text": "Zmiany cen nawozów i płodów oraz warunki zimowania upraw na Dolnym Śląsku."
     },
     {
-      "text": "Stan wilgotności gleby i opady na Dolnym Śląsku po październikowych deszczach w kontekście ozimin."
+      "text": "Aktualizacje monitoringu suszy IUNG-PIB i ewentualne usprawnienia systemu."
     }
   ],
   "sources": [
     {
-      "title": "Trwa nabór na inwestycje energetyczne w gospodarstwach",
-      "url": "https://www.gov.pl/web/arimr/trwa-nabor-na-inwestycje-energetyczne-w-gospodarstwach-nawet-17-mln-zl-wsparcia-dla-rolnikow"
+      "title": "Komunikat MRiRW - nowe terminy na sprzedaż i stosowanie środków (flufenacet i inne)",
+      "url": "https://www.gov.pl/web/rolnictwo/komunikat---nowe-terminy-na-sprzedaz-i-stosowanie-srodkow"
     },
     {
-      "title": "Fosforan amonu podrożał o 180 zł/t. Ceny nawozów na koniec października",
-      "url": "https://www.farmer.pl/produkcja-roslinna/nawozy/fosforan-amonu-podrozal-o-180-zl-t-sprawdzamy-ceny-nawozow-na-koniec-pazdziernika,186307.html"
+      "title": "Wycofanie flufenacetu - WIORIN Opole",
+      "url": "https://www.gov.pl/web/wiorin-opole/wycofanie-z-obrotu-i-stosowania-flufenacetu"
     },
     {
-      "title": "Ceny skupu zbóż, kukurydzy, oleistych 30.10.2026",
-      "url": "https://www.cenyrolnicze.pl/wiadomosci/rynki-rolne/zboza/44373-30-10-2026-ceny-skupu-zboz-kukurydzy-oleistych-i-straczkowych-spokojne-zakonczenie-miesiaca"
+      "title": "Wiadomości PIORiN",
+      "url": "https://www.gov.pl/web/piorin/wiadomosci"
     },
     {
-      "title": "ARiMR przypomina o terminie dokumentacji ekoschematów do 9 listopada",
-      "url": "https://wiescirolnicze.pl/prawo-i-finanse/arimr-przypomina-o-waznym-terminie-rolnicy-musza-zdazyc-do-9-listopada,35027/"
+      "title": "System Monitoringu Suszy Rolniczej IUNG-PIB",
+      "url": "https://susza.iung.pulawy.pl/"
     },
     {
-      "title": "System Monitoringu Suszy Rolniczej IUNG-PIB 2026",
-      "url": "https://susza.iung.pulawy.pl/en"
+      "title": "Przedłużenie sprzedaży flufenacetu do 10 listopada",
+      "url": "https://www.farmer.pl/produkcja-roslinna/ochrona-roslin/flufenacet-w-sprzedazy-do-10-listopada-termin-zostal-przedluzony,185393.html"
     }
   ]
 }
