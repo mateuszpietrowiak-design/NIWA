@@ -1,114 +1,113 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-11-15",
   "weekEmpty": false,
-  "note": "Przegląd nie zastępuje indywidualnej lustracji pól, badań gleby ani doradztwa lokalnego.",
+  "note": "Przegląd nie zastępuje lokalnego doradztwa, analiz gleby, własnych kalkulacji ani oficjalnych decyzji ARiMR/MRiRW.",
   "headlines": [
     {
       "grade": "A",
-      "text": "Do 9 listopada 2026 r. należy przekazać do ARiMR potwierdzenie wykonania praktyk nawożenia naturalnego w ekoschemacie Rolnictwo węglowe (zdjęcia geotagowane lub oświadczenie).",
-      "source": "ARiMR / doniesienia branżowe"
+      "text": "MRiRW opublikowało projekt wyższych stawek ekoschematów obszarowych na 2026 r., m.in. międzyplony ozime lub wsiewki 484,30 zł/ha oraz plan nawożenia podstawowy 96,86 zł/ha.",
+      "source": "MRiRW"
     },
     {
       "grade": "A",
-      "text": "Sprzedaż wybranych środków z flufenacetem przedłużona do 10 listopada 2026 r., stosowanie zapasów do 10 grudnia 2026 r. – ostatnia jesień z tą substancją w zbożach.",
-      "source": "MRiRW / WIORIN"
+      "text": "ARiMR wymagała do 9 listopada 2026 dokumentacji (zdjęcia geotagowane lub oświadczenie) dla praktyk ekoschematu Rolnictwo węglowe: nawozy naturalne płynne nie-rozbryzgowo oraz wymieszanie obornika w 12 h; możliwy wyjątek do 30 listopada przy niekorzystnej pogodzie.",
+      "source": "ARiMR"
     },
     {
       "grade": "B",
-      "text": "Ceny nawozów azotowych i NPK pozostają wysokie – saletra amonowa średnio ponad 2200 zł/t, Polifoska 6 powyżej 2800-3100 zł/t.",
-      "source": "raporty rynkowe"
+      "text": "Minister podpisał zaktualizowane niższe ceny referencyjne nawozów do pomocy 2026 (m.in. mocznik 2333,24 zł/t, saletra amonowa 1730,53 zł/t), co automatycznie wpływa na już złożone wnioski.",
+      "source": "MRiRW"
     },
     {
       "grade": "B",
-      "text": "Ceny skupu pszenicy konsumpcyjnej w okolicach 850-990 zł/t, rzepaku 2200-2500 zł/t – względna stabilizacja z lekkimi wahaniami.",
-      "source": "notowania rynkowe"
+      "text": "Ceny mokrej kukurydzy silnie spadły (nawet poniżej 500 zł/t na Dolnym Śląsku), rzepak osłabł, pszenica względnie stabilna; nawozy azotowe nadal drożeją na rynku detalicznym.",
+      "source": "rynek"
     },
     {
       "grade": "C",
-      "text": "PIORiN uczestniczy w międzynarodowych warsztatach nt. nielegalnych środków ochrony roślin (5-6 listopada 2026).",
-      "source": "PIORiN"
+      "text": "Projekt zmian od 2027 r. ma ograniczyć podwójne dokumentowanie zabiegów SOR w Integrowanej Produkcji przy prowadzeniu właściwej ewidencji; Sejm przyjął przepisy łagodzące kary za brak e-ewidencji do końca 2029 r.",
+      "source": "MRiRW"
     }
   ],
   "fertilization": [
     {
-      "text": "Wysokie ceny nawozów skłaniają do precyzyjnego dawkowania na podstawie aktualnych potrzeb; unikać zakupów spekulacyjnych bez analizy."
+      "text": "Nowe ceny referencyjne nawozów (podpisane 12 listopada) są niższe dla większości kategorii, co zwiększa potencjalną pomoc do już zakupionych nawozów w naborze zamkniętym 23 października."
     },
     {
-      "text": "Przy ekoschematach pilnować dokumentacji zastosowania nawozów naturalnych płynnych metodami innymi niż rozbryzgowe oraz wymieszania obornika."
+      "text": "Na rynku detalicznym saletra i RSM nadal drożeją (wzrosty nawet 200+ zł/t w ostatnich tygodniach), co skłania do ostrożnego planowania wiosennego azotu pod zboża i rzepak."
     }
   ],
-  "soil": [
-    {
-      "text": "IUNG-PIB kontynuuje monitoring suszy; wcześniejsze raporty wskazywały zagrożenie m.in. dla kukurydzy na Dolnym Śląsku – obserwować wilgotność gleby przed zimą."
-    }
-  ],
+  "soil": [],
   "protection": [
     {
-      "text": "Flufenacet: sprzedaż części preparatów do 10.11.2026, stosowanie i utylizacja do 10.12.2026 – sprawdzić zapasy i etykiety przed ewentualnymi zabiegami w oziminach."
+      "text": "10 listopada 2026 upłynął termin sprzedaży i dystrybucji części środków z flufenacetem; zapasy można wykorzystać lub unieszkodliwić do 10 grudnia – sprawdź etykiety i zapasy pod zboża ozime."
     },
     {
-      "text": "Unikać nielegalnych środków ochrony roślin – PIORiN intensyfikuje działania w tym zakresie."
+      "text": "Od 2027 r. planowane uproszczenie Notatnika IP: ewidencja SOR ma wystarczyć zamiast podwójnego wpisu; do 2029 r. kary za brak formy elektronicznej ograniczone do pouczeń przy prowadzeniu innej dokumentacji."
     }
   ],
   "subsidies": [
     {
-      "text": "Termin 9 listopada na dokumenty ekoschematów nawozowych; w niektórych przypadkach (warunki pogodowe) możliwe do 30 listopada."
+      "text": "Projekt stawek ekoschematów 2026 podnosi m.in. wartość punktu w Rolnictwie węglowym do 96,86 zł oraz płatności za międzyplony, uproszczone uprawy i integrowaną produkcję rolniczą (629,65 zł/ha)."
     },
     {
-      "text": "ARiMR wypłaciła już znaczną część zaliczek płatności bezpośrednich i obszarowych za 2026 r."
+      "text": "Jeśli realizowano praktyki nawozowe ekoschematu i nie złożono dokumentacji do 9 listopada, sprawdź możliwość wyjątku pogodowego do 30 listopada przez ARiMR (Mobilna ARiMR lub oświadczenie)."
     }
   ],
-  "tech": [],
+  "tech": [
+    {
+      "text": "IUNG-PIB jest partnerem konferencji Narodowe Wyzwania w Rolnictwie 18 listopada 2026 (m.in. panele o odporności na suszę, nawożeniu, ochronie i modelach regeneratywnych)."
+    }
+  ],
   "economy": [
     {
-      "text": "Nawozy drogie – saletra i NPK na wysokich poziomach, co wpływa na koszty wiosennego nawożenia ozimin i jarych."
+      "text": "Mokra kukurydza silnie potaniała (średnie ok. 540 zł/t, lokalnie na południu Polski 480–550 zł/t), co na Dolnym Śląsku utrudnia sprzedaż; sucha też w dół, pszenica konsumpcyjna ok. 850–970 zł/t."
     },
     {
-      "text": "Rzepak i zboża utrzymują relatywnie dobre ceny skupu w porównaniu do kosztów produkcji."
+      "text": "Rzepak w handlu ok. 2110–2380 zł/t (spadki), przetwórcy wyżej; soja i słonecznik stabilniejsze – warto monitorować lokalne skupy przed decyzjami o sprzedaży lub przechowywaniu."
+    },
+    {
+      "text": "Nawozy azotowe na rynku w górę mimo niższych cen referencyjnych do dopłat – kalkuluj opłacalność wiosennego nawożenia zbóż i rzepaku przy obecnych cenach płodów."
     }
   ],
   "doNow": [
     {
-      "text": "Jeśli realizowano praktyki ekoschematu z nawozami naturalnymi – przekazać dokumentację do ARiMR najpóźniej 9 listopada."
+      "text": "Sprawdź w ARiMR/PUE status dokumentacji ekoschematu Rolnictwo węglowe za praktyki nawozowe; przy braku i warunkach pogodowych złóż do 30 listopada."
     },
     {
-      "text": "Sprawdzić stany magazynowe środków z flufenacetem i zaplanować ewentualne użycie lub utylizację przed terminami."
+      "text": "Zrób inwentaryzację zapasów środków z flufenacetem – wykorzystaj lub zutylizuj zgodnie z terminami do 10 grudnia."
     },
     {
-      "text": "Ocenić stan ozimin (pszenica, żyto, pszenżyto, rzepak) i ewentualne potrzeby poprawkowych zabiegów jesiennych."
+      "text": "Porównaj lokalne oferty skupu kukurydzy i rzepaku na Dolnym Śląsku z kosztami suszenia/przechowania przed sprzedażą."
     }
   ],
   "watch": [
     {
-      "text": "Dalsze wycofywania substancji czynnych (m.in. dyskusje o diflufenikanie, prosulfokarbie) i dostępność alternatyw na 2027."
+      "text": "Finalne rozporządzenie MRiRW ze stawkami ekoschematów 2026 i ewentualne korekty po konsultacjach."
     },
     {
-      "text": "Zmiany cen nawozów i płodów oraz warunki zimowania upraw na Dolnym Śląsku."
+      "text": "Dalsze wycofywania/odnowienia substancji (prosulfokarb, chlorotoluron, pendimetalina, diflufenikan) oraz nowe rejestracje herbicydów do zbóż."
     },
     {
-      "text": "Aktualizacje monitoringu suszy IUNG-PIB i ewentualne usprawnienia systemu."
+      "text": "Kształtowanie się cen nawozów azotowych i gazu oraz wpływ na decyzje wiosenne pod pszenicę, jęczmień, rzepak i kukurydzę."
     }
   ],
   "sources": [
     {
-      "title": "Komunikat MRiRW - nowe terminy na sprzedaż i stosowanie środków (flufenacet i inne)",
-      "url": "https://www.gov.pl/web/rolnictwo/komunikat---nowe-terminy-na-sprzedaz-i-stosowanie-srodkow"
+      "title": "Ekoschematy obszarowe – MRiRW",
+      "url": "https://www.gov.pl/web/rolnictwo/ekoschematy-obszarowe"
     },
     {
-      "title": "Wycofanie flufenacetu - WIORIN Opole",
-      "url": "https://www.gov.pl/web/wiorin-opole/wycofanie-z-obrotu-i-stosowania-flufenacetu"
+      "title": "Ekoschematy związane z nawożeniem – termin dokumentacji ARiMR",
+      "url": "https://www.gov.pl/web/arimr/ekoschematy-zwiazane-z-nawozeniem--rolnicy-powinni-zlozyc-dokumentacje-potwierdzajaca-zabiegi-termin-uplywa-9-listopada"
     },
     {
-      "title": "Wiadomości PIORiN",
-      "url": "https://www.gov.pl/web/piorin/wiadomosci"
+      "title": "Narodowe Wyzwania w Rolnictwie 18 listopada 2026 – IUNG-PIB",
+      "url": "https://www.iung.pl/2026/11/12/narodowe-wyzwania-w-rolnictwie-18-listopada-2026-r-stadion-legii-w-warszawie/"
     },
     {
-      "title": "System Monitoringu Suszy Rolniczej IUNG-PIB",
-      "url": "https://susza.iung.pulawy.pl/"
-    },
-    {
-      "title": "Przedłużenie sprzedaży flufenacetu do 10 listopada",
-      "url": "https://www.farmer.pl/produkcja-roslinna/ochrona-roslin/flufenacet-w-sprzedazy-do-10-listopada-termin-zostal-przedluzony,185393.html"
+      "title": "Rejestr Środków Ochrony Roślin – aktualizacja MRiRW",
+      "url": "https://www.gov.pl/web/rolnictwo/rejestr-rodkow-ochrony-roslin"
     }
   ]
 }
