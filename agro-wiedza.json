@@ -1,113 +1,140 @@
 {
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-11-22",
   "weekEmpty": false,
-  "note": "Przegląd nie zastępuje lokalnego doradztwa, analiz gleby, własnych kalkulacji ani oficjalnych decyzji ARiMR/MRiRW.",
+  "note": "Przegląd cotygodniowy nie zastępuje lokalnego doradztwa, badań gleby ani oficjalnych decyzji ARiMR, PIORiN i MRiRW.",
   "headlines": [
     {
       "grade": "A",
-      "text": "MRiRW opublikowało projekt wyższych stawek ekoschematów obszarowych na 2026 r., m.in. międzyplony ozime lub wsiewki 484,30 zł/ha oraz plan nawożenia podstawowy 96,86 zł/ha.",
-      "source": "MRiRW"
+      "text": "ARiMR wydała już ponad 243 tys. decyzji w sprawie dopłat do nawozów i paliwa rolniczego; wypłaty mają ruszyć pod koniec listopada.",
+      "source": "ARiMR/Farmer"
     },
     {
       "grade": "A",
-      "text": "ARiMR wymagała do 9 listopada 2026 dokumentacji (zdjęcia geotagowane lub oświadczenie) dla praktyk ekoschematu Rolnictwo węglowe: nawozy naturalne płynne nie-rozbryzgowo oraz wymieszanie obornika w 12 h; możliwy wyjątek do 30 listopada przy niekorzystnej pogodzie.",
-      "source": "ARiMR"
-    },
-    {
-      "grade": "B",
-      "text": "Minister podpisał zaktualizowane niższe ceny referencyjne nawozów do pomocy 2026 (m.in. mocznik 2333,24 zł/t, saletra amonowa 1730,53 zł/t), co automatycznie wpływa na już złożone wnioski.",
+      "text": "MRiRW zaktualizowało Rejestr Środków Ochrony Roślin 17 listopada 2026 r. – warto sprawdzić status posiadanych preparatów przed ewentualnym użyciem.",
       "source": "MRiRW"
     },
     {
       "grade": "B",
-      "text": "Ceny mokrej kukurydzy silnie spadły (nawet poniżej 500 zł/t na Dolnym Śląsku), rzepak osłabł, pszenica względnie stabilna; nawozy azotowe nadal drożeją na rynku detalicznym.",
-      "source": "rynek"
+      "text": "Sprzedaż i dystrybucja środków z flufenacetem zakończyła się 10 listopada; stosowanie, przechowywanie i utylizacja zapasów możliwe do 10 grudnia 2026 r.",
+      "source": "MRiRW"
+    },
+    {
+      "grade": "B",
+      "text": "Zaktualizowano ceny referencyjne nawozów mineralnych (ogłoszenie z 12 listopada) – niższe m.in. dla mocznika i saletry amonowej, co wpływa na wysokość dopłat.",
+      "source": "MRiRW"
     },
     {
       "grade": "C",
-      "text": "Projekt zmian od 2027 r. ma ograniczyć podwójne dokumentowanie zabiegów SOR w Integrowanej Produkcji przy prowadzeniu właściwej ewidencji; Sejm przyjął przepisy łagodzące kary za brak e-ewidencji do końca 2029 r.",
-      "source": "MRiRW"
+      "text": "Dla części gospodarstw w ekoschemacie Rolnictwo węglowe termin na dokumenty potwierdzające praktyki nawozowe wydłużony do 30 listopada przy niekorzystnej pogodzie.",
+      "source": "ARiMR"
     }
   ],
   "fertilization": [
     {
-      "text": "Nowe ceny referencyjne nawozów (podpisane 12 listopada) są niższe dla większości kategorii, co zwiększa potencjalną pomoc do już zakupionych nawozów w naborze zamkniętym 23 października."
+      "text": "Nowe ceny referencyjne brutto: mocznik od 38% N – 2333 zł/t, saletra amonowa od 30% N – 1730 zł/t, Polifoska 6-20-30 – 2714 zł/t. Warto porównać z lokalnymi ofertami przed zakupami na wiosnę.",
+      "source": "MRiRW"
     },
     {
-      "text": "Na rynku detalicznym saletra i RSM nadal drożeją (wzrosty nawet 200+ zł/t w ostatnich tygodniach), co skłania do ostrożnego planowania wiosennego azotu pod zboża i rzepak."
+      "text": "Ceny rynkowe saletry amonowej w połowie listopada wahały się regionalnie od ok. 2100 do 2500 zł/t netto, mocznika wyżej – monitoruj oferty dystrybutorów.",
+      "source": "topagrar"
     }
   ],
-  "soil": [],
+  "soil": [
+    {
+      "text": "Monitoring suszy rolniczej IUNG-PIB za 2026 zakończony; na Dolnym Śląsku w sezonie odnotowywano lokalne zagrożenia m.in. dla zbóż i kukurydzy – teraz skup się na ocenie stanu ozimin po ochłodzeniu.",
+      "source": "IUNG-PIB"
+    }
+  ],
   "protection": [
     {
-      "text": "10 listopada 2026 upłynął termin sprzedaży i dystrybucji części środków z flufenacetem; zapasy można wykorzystać lub unieszkodliwić do 10 grudnia – sprawdź etykiety i zapasy pod zboża ozime."
+      "text": "Rejestr SOR zaktualizowany 17.11.2026 – sprawdź aktualność zezwoleń i terminy zużycia zapasów przed zabiegami jesiennymi lub wiosennymi.",
+      "source": "MRiRW"
     },
     {
-      "text": "Od 2027 r. planowane uproszczenie Notatnika IP: ewidencja SOR ma wystarczyć zamiast podwójnego wpisu; do 2029 r. kary za brak formy elektronicznej ograniczone do pouczeń przy prowadzeniu innej dokumentacji."
+      "text": "Flufenacet: sprzedaż do 10.11.2026 zakończona, stosowanie zapasów do 10.12.2026; dotyczy herbicydów w zbożach ozimych (pszenica itp.).",
+      "source": "MRiRW"
+    },
+    {
+      "text": "Projekt zmian w Notatniku IP od 2027 r. ma zmniejszyć dublowanie wpisów zabiegów ochrony roślin przy prowadzeniu ewidencji.",
+      "source": "MRiRW/Agrofakt"
     }
   ],
   "subsidies": [
     {
-      "text": "Projekt stawek ekoschematów 2026 podnosi m.in. wartość punktu w Rolnictwie węglowym do 96,86 zł oraz płatności za międzyplony, uproszczone uprawy i integrowaną produkcję rolniczą (629,65 zł/ha)."
+      "text": "Dopłaty do nawozów i paliwa: ponad 243 tys. decyzji do 19.11, wypłaty planowane na koniec listopada, przed świętami.",
+      "source": "ARiMR"
     },
     {
-      "text": "Jeśli realizowano praktyki nawozowe ekoschematu i nie złożono dokumentacji do 9 listopada, sprawdź możliwość wyjątku pogodowego do 30 listopada przez ARiMR (Mobilna ARiMR lub oświadczenie)."
+      "text": "Ekoschemat Rolnictwo węglowe – dokumenty za praktyki nawozowe (płynne inne niż rozbryzg, wymieszanie obornika) do 9.11 lub 30.11 przy złej pogodzie.",
+      "source": "ARiMR"
+    },
+    {
+      "text": "Zaliczki dopłat bezpośrednich i obszarowych 2026: ARiMR wypłaciła już ponad 12 mld zł; sprawdź konto bankowe.",
+      "source": "ARiMR"
     }
   ],
   "tech": [
     {
-      "text": "IUNG-PIB jest partnerem konferencji Narodowe Wyzwania w Rolnictwie 18 listopada 2026 (m.in. panele o odporności na suszę, nawożeniu, ochronie i modelach regeneratywnych)."
+      "text": "Portal Rolnika – planowane uruchomienie wirtualnego asystenta AI (Plonek) pod koniec listopada oraz rozwój eDoradcy.",
+      "source": "ARiMR"
     }
   ],
   "economy": [
     {
-      "text": "Mokra kukurydza silnie potaniała (średnie ok. 540 zł/t, lokalnie na południu Polski 480–550 zł/t), co na Dolnym Śląsku utrudnia sprzedaż; sucha też w dół, pszenica konsumpcyjna ok. 850–970 zł/t."
+      "text": "Ceny skupu pszenicy konsumpcyjnej średnio ok. 900–950 zł/t, rzepaku 2300–2450 zł/t, kukurydzy suchej ok. 900 zł/t (notowania połowa–koniec listopada).",
+      "source": "cenyrolnicze/topagrar"
     },
     {
-      "text": "Rzepak w handlu ok. 2110–2380 zł/t (spadki), przetwórcy wyżej; soja i słonecznik stabilniejsze – warto monitorować lokalne skupy przed decyzjami o sprzedaży lub przechowywaniu."
+      "text": "Nawozy nadal drogie względem referencyjnych; różnice regionalne duże – negocjuj i porównuj oferty.",
+      "source": "topagrar"
     },
     {
-      "text": "Nawozy azotowe na rynku w górę mimo niższych cen referencyjnych do dopłat – kalkuluj opłacalność wiosennego nawożenia zbóż i rzepaku przy obecnych cenach płodów."
+      "text": "Na MATIF rzepak i zboża wahały się; krajowe skupy reagują z opóźnieniem – obserwuj trend przed sprzedażą.",
+      "source": "Euronext/notowania"
     }
   ],
   "doNow": [
     {
-      "text": "Sprawdź w ARiMR/PUE status dokumentacji ekoschematu Rolnictwo węglowe za praktyki nawozowe; przy braku i warunkach pogodowych złóż do 30 listopada."
+      "text": "Sprawdź status środków ochrony w aktualnym rejestrze MRiRW i zużyj legalne zapasy flufenacetu do 10 grudnia."
     },
     {
-      "text": "Zrób inwentaryzację zapasów środków z flufenacetem – wykorzystaj lub zutylizuj zgodnie z terminami do 10 grudnia."
+      "text": "Jeśli dotyczy Cię ekoschemat nawozowy i masz prawo do przedłużenia – dostarcz dokumenty do ARiMR do 30 listopada."
     },
     {
-      "text": "Porównaj lokalne oferty skupu kukurydzy i rzepaku na Dolnym Śląsku z kosztami suszenia/przechowania przed sprzedażą."
+      "text": "Zweryfikuj, czy decyzja o dopłacie do nawozów/paliwa została wydana i czy konto bankowe jest aktywne."
     }
   ],
   "watch": [
     {
-      "text": "Finalne rozporządzenie MRiRW ze stawkami ekoschematów 2026 i ewentualne korekty po konsultacjach."
+      "text": "Termin stosowania flufenacetu – 10 grudnia 2026 r."
     },
     {
-      "text": "Dalsze wycofywania/odnowienia substancji (prosulfokarb, chlorotoluron, pendimetalina, diflufenikan) oraz nowe rejestracje herbicydów do zbóż."
+      "text": "Wypłaty dopłat do nawozów i paliwa – koniec listopada/przed świętami."
     },
     {
-      "text": "Kształtowanie się cen nawozów azotowych i gazu oraz wpływ na decyzje wiosenne pod pszenicę, jęczmień, rzepak i kukurydzę."
+      "text": "Stan ozimin (pszenica, żyto, pszenżyto, jęczmień, rzepak) po pierwszym ochłodzeniu i możliwych opadach śniegu na Dolnym Śląsku."
     }
   ],
   "sources": [
     {
-      "title": "Ekoschematy obszarowe – MRiRW",
-      "url": "https://www.gov.pl/web/rolnictwo/ekoschematy-obszarowe"
-    },
-    {
-      "title": "Ekoschematy związane z nawożeniem – termin dokumentacji ARiMR",
-      "url": "https://www.gov.pl/web/arimr/ekoschematy-zwiazane-z-nawozeniem--rolnicy-powinni-zlozyc-dokumentacje-potwierdzajaca-zabiegi-termin-uplywa-9-listopada"
-    },
-    {
-      "title": "Narodowe Wyzwania w Rolnictwie 18 listopada 2026 – IUNG-PIB",
-      "url": "https://www.iung.pl/2026/11/12/narodowe-wyzwania-w-rolnictwie-18-listopada-2026-r-stadion-legii-w-warszawie/"
-    },
-    {
-      "title": "Rejestr Środków Ochrony Roślin – aktualizacja MRiRW",
+      "title": "Rejestr Środków Ochrony Roślin – aktualizacja 17.11.2026",
       "url": "https://www.gov.pl/web/rolnictwo/rejestr-rodkow-ochrony-roslin"
+    },
+    {
+      "title": "Ekoschematy związane z nawożeniem – termin dokumentów",
+      "url": "https://www.gov.pl/web/arimr/ekoschematy-zwiazane-z-nawozeniem--9-listopada-ostatni-dzien-na-przekazanie-dokumentow"
+    },
+    {
+      "title": "ARiMR aktualności – dopłaty i nabory listopad 2026",
+      "url": "https://www.gov.pl/web/arimr"
+    },
+    {
+      "title": "Ogłoszenie MRiRW w sprawie średnich cen nawozów mineralnych",
+      "url": "https://www.gov.pl/web/rolnictwo/ogloszenie-ministra-rolnictwa-i-rozwoju-wsi-w-sprawie-srednich-cen-typów-nawozow-mineralnych"
+    },
+    {
+      "title": "SMSR IUNG-PIB – System Monitoringu Suszy Rolniczej",
+      "url": "https://susza.iung.pulawy.pl/"
     }
   ]
 }
