@@ -1,140 +1,110 @@
 {
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "weekEmpty": false,
-  "note": "Przegląd cotygodniowy nie zastępuje lokalnego doradztwa, badań gleby ani oficjalnych decyzji ARiMR, PIORiN i MRiRW.",
+  "note": "Przegląd nie zastępuje indywidualnego doradztwa agronomicznego, badań gleby ani weryfikacji etykiet i decyzji ARiMR dla konkretnego gospodarstwa.",
   "headlines": [
     {
       "grade": "A",
-      "text": "ARiMR wydała już ponad 243 tys. decyzji w sprawie dopłat do nawozów i paliwa rolniczego; wypłaty mają ruszyć pod koniec listopada.",
-      "source": "ARiMR/Farmer"
+      "text": "MRiRW opublikowało 17 listopada 2026 zaktualizowany rejestr środków ochrony roślin – przed każdym zabiegiem sprawdź status zezwolenia i okres zużycia zapasów, bo data na opakowaniu nie wystarczy.",
+      "source": "MRiRW"
     },
     {
       "grade": "A",
-      "text": "MRiRW zaktualizowało Rejestr Środków Ochrony Roślin 17 listopada 2026 r. – warto sprawdzić status posiadanych preparatów przed ewentualnym użyciem.",
-      "source": "MRiRW"
-    },
-    {
-      "grade": "B",
-      "text": "Sprzedaż i dystrybucja środków z flufenacetem zakończyła się 10 listopada; stosowanie, przechowywanie i utylizacja zapasów możliwe do 10 grudnia 2026 r.",
-      "source": "MRiRW"
-    },
-    {
-      "grade": "B",
-      "text": "Zaktualizowano ceny referencyjne nawozów mineralnych (ogłoszenie z 12 listopada) – niższe m.in. dla mocznika i saletry amonowej, co wpływa na wysokość dopłat.",
-      "source": "MRiRW"
-    },
-    {
-      "grade": "C",
-      "text": "Dla części gospodarstw w ekoschemacie Rolnictwo węglowe termin na dokumenty potwierdzające praktyki nawozowe wydłużony do 30 listopada przy niekorzystnej pogodzie.",
+      "text": "ARiMR od 1 grudnia 2026 rozpoczyna wypłatę płatności końcowych dopłat bezpośrednich i obszarowych za 2026 po zaliczkach wynoszących 12,35 mld zł; sprawdź aktualność rachunku bankowego.",
       "source": "ARiMR"
+    },
+    {
+      "grade": "A",
+      "text": "Od 25 listopada ARiMR wypłaca dopłaty do nawozów mineralnych i paliwa rolniczego – pierwsze 45 mln zł trafiło do rolników, łącznie do końca miesiąca ok. 250 mln zł.",
+      "source": "ARiMR"
+    },
+    {
+      "grade": "B",
+      "text": "Senat przyjął bez poprawek nowelizację ustawy o środkach ochrony roślin – do końca 2029 r. brak kar grzywny za brak elektronicznej ewidencji ŚOR (przy dokumentacji w innym formacie kontrola wychowawcza).",
+      "source": "Senat / MRiRW"
+    },
+    {
+      "grade": "B",
+      "text": "Ceny nawozów NPK i azotowych dalej rosną – w ostatnich dwóch tygodniach NPK średnio o ok. 20 zł/t, RSM 32 o 100 zł/t do średnio 2500 zł/t.",
+      "source": "Farmer.pl"
     }
   ],
   "fertilization": [
     {
-      "text": "Nowe ceny referencyjne brutto: mocznik od 38% N – 2333 zł/t, saletra amonowa od 30% N – 1730 zł/t, Polifoska 6-20-30 – 2714 zł/t. Warto porównać z lokalnymi ofertami przed zakupami na wiosnę.",
-      "source": "MRiRW"
+      "text": "Polifoska 6 średnio 3170 zł/t, Polifoska 8 3250 zł/t (wzrost o 20 zł/t w 2 tygodnie); importowane NPK 7-20-30 drożeją o 60 zł/t do ok. 2670 zł/t."
     },
     {
-      "text": "Ceny rynkowe saletry amonowej w połowie listopada wahały się regionalnie od ok. 2100 do 2500 zł/t netto, mocznika wyżej – monitoruj oferty dystrybutorów.",
-      "source": "topagrar"
+      "text": "Nawozy azotowe: saletra Pulan średnio 2620 zł/t (+60 zł), RSM 32 2500 zł/t (+100 zł), Saletrzak 27 2220 zł/t (+90 zł) w ostatnich dwóch tygodniach."
     }
   ],
-  "soil": [
-    {
-      "text": "Monitoring suszy rolniczej IUNG-PIB za 2026 zakończony; na Dolnym Śląsku w sezonie odnotowywano lokalne zagrożenia m.in. dla zbóż i kukurydzy – teraz skup się na ocenie stanu ozimin po ochłodzeniu.",
-      "source": "IUNG-PIB"
-    }
-  ],
+  "soil": [],
   "protection": [
     {
-      "text": "Rejestr SOR zaktualizowany 17.11.2026 – sprawdź aktualność zezwoleń i terminy zużycia zapasów przed zabiegami jesiennymi lub wiosennymi.",
-      "source": "MRiRW"
+      "text": "Aktualny rejestr ŚOR MRiRW ze stanem na 17.11.2026 – weryfikuj zezwolenia, substancje czynne i terminy zużycia zapasów przed stosowaniem w zbożach, rzepaku czy kukurydzy."
     },
     {
-      "text": "Flufenacet: sprzedaż do 10.11.2026 zakończona, stosowanie zapasów do 10.12.2026; dotyczy herbicydów w zbożach ozimych (pszenica itp.).",
-      "source": "MRiRW"
-    },
-    {
-      "text": "Projekt zmian w Notatniku IP od 2027 r. ma zmniejszyć dublowanie wpisów zabiegów ochrony roślin przy prowadzeniu ewidencji.",
-      "source": "MRiRW/Agrofakt"
+      "text": "Do 31.12.2029 brak grzywien za brak e-ewidencji ŚOR, jeśli prowadzona jest dokumentacja w innym formacie; ustawa po Senacie czeka na podpis prezydenta."
     }
   ],
   "subsidies": [
     {
-      "text": "Dopłaty do nawozów i paliwa: ponad 243 tys. decyzji do 19.11, wypłaty planowane na koniec listopada, przed świętami.",
-      "source": "ARiMR"
+      "text": "Płatności końcowe dopłat 2026 od 1 grudnia; zaliczki (do 75% bezpośrednich, 85% obszarowych) zakończone 30 listopada – łącznie 12,35 mld zł."
     },
     {
-      "text": "Ekoschemat Rolnictwo węglowe – dokumenty za praktyki nawozowe (płynne inne niż rozbryzg, wymieszanie obornika) do 9.11 lub 30.11 przy złej pogodzie.",
-      "source": "ARiMR"
-    },
-    {
-      "text": "Zaliczki dopłat bezpośrednich i obszarowych 2026: ARiMR wypłaciła już ponad 12 mld zł; sprawdź konto bankowe.",
-      "source": "ARiMR"
+      "text": "Wypłaty dopłat do nawozów i paliwa ruszyły 25.11.2026; nabór trwał do 23.10, decyzje niemal wydane – sprawdź PUE ARiMR."
     }
   ],
-  "tech": [
-    {
-      "text": "Portal Rolnika – planowane uruchomienie wirtualnego asystenta AI (Plonek) pod koniec listopada oraz rozwój eDoradcy.",
-      "source": "ARiMR"
-    }
-  ],
+  "tech": [],
   "economy": [
     {
-      "text": "Ceny skupu pszenicy konsumpcyjnej średnio ok. 900–950 zł/t, rzepaku 2300–2450 zł/t, kukurydzy suchej ok. 900 zł/t (notowania połowa–koniec listopada).",
-      "source": "cenyrolnicze/topagrar"
+      "text": "Ceny nawozów rosną systematycznie od miesięcy – NPK ok. 20% drożej niż na początku roku, azotowe mocniej; planuj zakupy pod wiosnę ostrożnie."
     },
     {
-      "text": "Nawozy nadal drogie względem referencyjnych; różnice regionalne duże – negocjuj i porównuj oferty.",
-      "source": "topagrar"
-    },
-    {
-      "text": "Na MATIF rzepak i zboża wahały się; krajowe skupy reagują z opóźnieniem – obserwuj trend przed sprzedażą.",
-      "source": "Euronext/notowania"
+      "text": "Rzepak w skupie ok. 2380-2500 zł/t, pszenica konsumpcyjna 880-1000 zł/t, kukurydza sucha 840-960 zł/t – notowania stabilne lub lekko zmienne w końcu listopada."
     }
   ],
   "doNow": [
     {
-      "text": "Sprawdź status środków ochrony w aktualnym rejestrze MRiRW i zużyj legalne zapasy flufenacetu do 10 grudnia."
+      "text": "Sprawdź aktualny rejestr ŚOR na gov.pl i status magazynowanych środków przed ewentualnymi zabiegami jesiennymi lub planowaniem wiosennym."
     },
     {
-      "text": "Jeśli dotyczy Cię ekoschemat nawozowy i masz prawo do przedłużenia – dostarcz dokumenty do ARiMR do 30 listopada."
+      "text": "Zweryfikuj w PUE ARiMR decyzje o dopłatach do nawozów/paliwa oraz aktualność numeru rachunku bankowego, by uniknąć zwrotów przelewów."
     },
     {
-      "text": "Zweryfikuj, czy decyzja o dopłacie do nawozów/paliwa została wydana i czy konto bankowe jest aktywne."
+      "text": "Przygotuj się na płatności końcowe od 1 grudnia – monitoruj konto i korespondencję elektroniczną."
     }
   ],
   "watch": [
     {
-      "text": "Termin stosowania flufenacetu – 10 grudnia 2026 r."
+      "text": "Podpis prezydenta pod ustawą o ewidencji ŚOR i ewentualne wytyczne PIORiN/MRiRW dotyczące okresu przejściowego."
     },
     {
-      "text": "Wypłaty dopłat do nawozów i paliwa – koniec listopada/przed świętami."
+      "text": "Dalsze zmiany cen nawozów i płodów oraz kolejne aktualizacje rejestru ŚOR (co ok. 3 miesiące)."
     },
     {
-      "text": "Stan ozimin (pszenica, żyto, pszenżyto, jęczmień, rzepak) po pierwszym ochłodzeniu i możliwych opadach śniegu na Dolnym Śląsku."
+      "text": "Harmonogram dalszych wypłat ARiMR i ewentualne współczynniki korygujące przy dopłatach do nawozów."
     }
   ],
   "sources": [
     {
-      "title": "Rejestr Środków Ochrony Roślin – aktualizacja 17.11.2026",
+      "title": "Rejestr Środków Ochrony Roślin - aktualizacja 17.11.2026",
       "url": "https://www.gov.pl/web/rolnictwo/rejestr-rodkow-ochrony-roslin"
     },
     {
-      "title": "Ekoschematy związane z nawożeniem – termin dokumentów",
-      "url": "https://www.gov.pl/web/arimr/ekoschematy-zwiazane-z-nawozeniem--9-listopada-ostatni-dzien-na-przekazanie-dokumentow"
+      "title": "Dopłaty do nawozów i paliwa – rozpoczęły się wypłaty",
+      "url": "https://www.gov.pl/web/arimr/doplaty-do-nawozow-i-paliwa--rozpoczely-sie-wyplaty"
     },
     {
-      "title": "ARiMR aktualności – dopłaty i nabory listopad 2026",
-      "url": "https://www.gov.pl/web/arimr"
+      "title": "Dopłaty 2026: 12,35 mld zł zaliczek, płatności końcowe od 1 grudnia",
+      "url": "https://www.gov.pl/web/arimr/doplaty-2026-1235-mld-zl-wyplacone-w-ramach-zaliczek-od-1-grudnia-realizujemy-platnosci-koncowe"
     },
     {
-      "title": "Ogłoszenie MRiRW w sprawie średnich cen nawozów mineralnych",
-      "url": "https://www.gov.pl/web/rolnictwo/ogloszenie-ministra-rolnictwa-i-rozwoju-wsi-w-sprawie-srednich-cen-typów-nawozow-mineralnych"
+      "title": "Ceny nawozów NPK na koniec listopada",
+      "url": "https://www.farmer.pl/produkcja-roslinna/nawozy/ceny-nawozow-npk-na-koniec-listopada-sprawdzilismy-o-ile-podrozaly,187777.html"
     },
     {
-      "title": "SMSR IUNG-PIB – System Monitoringu Suszy Rolniczej",
-      "url": "https://susza.iung.pulawy.pl/"
+      "title": "Bez kar do 2029 r. Senat przyjął ustawę o ewidencji ŚOR",
+      "url": "https://www.farmer.pl/produkcja-roslinna/ochrona-roslin/bez-kar-do-2029-r-senat-przyjal-ustawe-rolnicy-zyskaja-wiecej-czasu,187750.html"
     }
   ]
 }
