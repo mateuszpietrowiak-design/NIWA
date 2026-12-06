@@ -1,110 +1,114 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "weekEmpty": false,
-  "note": "Przegląd nie zastępuje indywidualnego doradztwa agronomicznego, badań gleby ani weryfikacji etykiet i decyzji ARiMR dla konkretnego gospodarstwa.",
+  "note": "Przegląd nie zastępuje lokalnego doradztwa, badań gleby, aktualnych etykiet śor ani indywidualnych decyzji ARiMR.",
   "headlines": [
     {
       "grade": "A",
-      "text": "MRiRW opublikowało 17 listopada 2026 zaktualizowany rejestr środków ochrony roślin – przed każdym zabiegiem sprawdź status zezwolenia i okres zużycia zapasów, bo data na opakowaniu nie wystarczy.",
+      "text": "ARiMR wypłaca dopłaty do nawozów mineralnych i paliwa – do 4 grudnia prawie 287 mln zł na kontach rolników, decyzje dostępne w Portalu Rolnika.",
+      "source": "ARiMR"
+    },
+    {
+      "grade": "A",
+      "text": "Trwają płatności końcowe dopłat bezpośrednich i obszarowych 2026 – od 1 grudnia kolejne przelewy po zaliczkach.",
+      "source": "ARiMR"
+    },
+    {
+      "grade": "B",
+      "text": "Rejestr środków ochrony roślin zaktualizowany 1-2 grudnia 2026 – warto sprawdzić przed planowaniem zabiegów wiosennych.",
       "source": "MRiRW"
     },
     {
-      "grade": "A",
-      "text": "ARiMR od 1 grudnia 2026 rozpoczyna wypłatę płatności końcowych dopłat bezpośrednich i obszarowych za 2026 po zaliczkach wynoszących 12,35 mld zł; sprawdź aktualność rachunku bankowego.",
-      "source": "ARiMR"
-    },
-    {
-      "grade": "A",
-      "text": "Od 25 listopada ARiMR wypłaca dopłaty do nawozów mineralnych i paliwa rolniczego – pierwsze 45 mln zł trafiło do rolników, łącznie do końca miesiąca ok. 250 mln zł.",
-      "source": "ARiMR"
-    },
-    {
       "grade": "B",
-      "text": "Senat przyjął bez poprawek nowelizację ustawy o środkach ochrony roślin – do końca 2029 r. brak kar grzywny za brak elektronicznej ewidencji ŚOR (przy dokumentacji w innym formacie kontrola wychowawcza).",
-      "source": "Senat / MRiRW"
+      "text": "Według IOR-PIB ok. 32% herbicydów z rejestru nie jest rekomendowanych do integrowanej produkcji – sprawdzać wykazy IP przed zabiegiem.",
+      "source": "IOR-PIB"
     },
     {
-      "grade": "B",
-      "text": "Ceny nawozów NPK i azotowych dalej rosną – w ostatnich dwóch tygodniach NPK średnio o ok. 20 zł/t, RSM 32 o 100 zł/t do średnio 2500 zł/t.",
-      "source": "Farmer.pl"
+      "grade": "C",
+      "text": "Termin zużycia zapasów środków z flufenacetem upływa 10 grudnia 2026 – kontrola magazynu i utylizacja zalecana.",
+      "source": "MRiRW/PIORiN"
     }
   ],
   "fertilization": [
     {
-      "text": "Polifoska 6 średnio 3170 zł/t, Polifoska 8 3250 zł/t (wzrost o 20 zł/t w 2 tygodnie); importowane NPK 7-20-30 drożeją o 60 zł/t do ok. 2670 zł/t."
+      "text": "ARiMR kontynuuje wypłaty rekompensat za nawozy zakupione w okresie marzec-sierpień 2026; średnie kwoty ok. 3 tys. zł, limit 500 zł/ha."
     },
     {
-      "text": "Nawozy azotowe: saletra Pulan średnio 2620 zł/t (+60 zł), RSM 32 2500 zł/t (+100 zł), Saletrzak 27 2220 zł/t (+90 zł) w ostatnich dwóch tygodniach."
+      "text": "Ceny nawozów azotowych i NPK pozostają wysokie pod koniec listopada – saletra ok. 2500-2700 zł/t, Polifoska 6 ok. 3100-3200 zł/t; rolnicy wstrzymują zakupy."
     }
   ],
-  "soil": [],
+  "soil": [
+    {
+      "text": "Wapnowanie możliwe zimą przy odpowiedniej pogodzie (gleba nie zamarznięta, bez śniegu i nadmiernej wilgoci) – okno pogodowe w grudniu może pozwolić na regulację odczynu."
+    }
+  ],
   "protection": [
     {
-      "text": "Aktualny rejestr ŚOR MRiRW ze stanem na 17.11.2026 – weryfikuj zezwolenia, substancje czynne i terminy zużycia zapasów przed stosowaniem w zbożach, rzepaku czy kukurydzy."
+      "text": "Od 2027 r. obowiązek elektronicznej ewidencji zabiegów śor dla profesjonalistów, z okresem przejściowym do końca 2029 r. bez kar za papier."
     },
     {
-      "text": "Do 31.12.2029 brak grzywien za brak e-ewidencji ŚOR, jeśli prowadzona jest dokumentacja w innym formacie; ustawa po Senacie czeka na podpis prezydenta."
+      "text": "Aktualny rejestr śor MRiRW z 1-2.12.2026 oraz wykazy do IP na platformie IOR-PIB – kluczowe przed sezonem."
     }
   ],
   "subsidies": [
     {
-      "text": "Płatności końcowe dopłat 2026 od 1 grudnia; zaliczki (do 75% bezpośrednich, 85% obszarowych) zakończone 30 listopada – łącznie 12,35 mld zł."
+      "text": "Płatności końcowe WPR 2026 ruszyły 1 grudnia; łącznie z zaliczkami już ponad 12 mld zł przekazane."
     },
     {
-      "text": "Wypłaty dopłat do nawozów i paliwa ruszyły 25.11.2026; nabór trwał do 23.10, decyzje niemal wydane – sprawdź PUE ARiMR."
+      "text": "Dopłaty do nawozów i paliwa: większość pozostałych środków (ok. 550 mln zł) planowana w grudniu."
     }
   ],
   "tech": [],
   "economy": [
     {
-      "text": "Ceny nawozów rosną systematycznie od miesięcy – NPK ok. 20% drożej niż na początku roku, azotowe mocniej; planuj zakupy pod wiosnę ostrożnie."
+      "text": "Ceny pszenicy konsumpcyjnej w skupach ok. 950-1000 zł/t, rzepaku 2300-2500 zł/t; lekkie wzrosty pod koniec listopada/początek grudnia."
     },
     {
-      "text": "Rzepak w skupie ok. 2380-2500 zł/t, pszenica konsumpcyjna 880-1000 zł/t, kukurydza sucha 840-960 zł/t – notowania stabilne lub lekko zmienne w końcu listopada."
+      "text": "Kukurydza sucha ok. 900-940 zł/t, mokra niżej; zbiory w niektórych regionach jeszcze trwają."
     }
   ],
   "doNow": [
     {
-      "text": "Sprawdź aktualny rejestr ŚOR na gov.pl i status magazynowanych środków przed ewentualnymi zabiegami jesiennymi lub planowaniem wiosennym."
+      "text": "Sprawdzić decyzje o dopłatach do nawozów/paliwa i dopłatach końcowych w Portalu Rolnika oraz status rachunku bankowego."
     },
     {
-      "text": "Zweryfikuj w PUE ARiMR decyzje o dopłatach do nawozów/paliwa oraz aktualność numeru rachunku bankowego, by uniknąć zwrotów przelewów."
+      "text": "Przejrzeć magazyn śor pod kątem flufenacetu i innych wycofanych – zużyć lub utylizować do 10.12.2026."
     },
     {
-      "text": "Przygotuj się na płatności końcowe od 1 grudnia – monitoruj konto i korespondencję elektroniczną."
+      "text": "Przy sprzyjającej pogodzie rozważyć wapnowanie na kwaśnych stanowiskach pod zboża i rzepak."
     }
   ],
   "watch": [
     {
-      "text": "Podpis prezydenta pod ustawą o ewidencji ŚOR i ewentualne wytyczne PIORiN/MRiRW dotyczące okresu przejściowego."
+      "text": "Dalsze wypłaty ARiMR i ewentualne korekty stawek ekoschematów 2026."
     },
     {
-      "text": "Dalsze zmiany cen nawozów i płodów oraz kolejne aktualizacje rejestru ŚOR (co ok. 3 miesiące)."
+      "text": "Zmiany w rejestrze śor i wykazy IP przed wiosennymi zabiegami w zbożach, rzepaku i kukurydzy."
     },
     {
-      "text": "Harmonogram dalszych wypłat ARiMR i ewentualne współczynniki korygujące przy dopłatach do nawozów."
+      "text": "Ceny nawozów i zbóż w grudniu – wpływ na plany zakupów i sprzedaży."
     }
   ],
   "sources": [
     {
-      "title": "Rejestr Środków Ochrony Roślin - aktualizacja 17.11.2026",
+      "title": "Prawie 287 mln zł dopłat do nawozów i paliwa na kontach rolników",
+      "url": "https://www.gov.pl/web/arimr/prawie-287-mln-zl-doplat-do-nawozow-i-paliwa-na-kontach-rolnikow"
+    },
+    {
+      "title": "Trwa realizacja płatności końcowych dopłat bezpośrednich i obszarowych 2026",
+      "url": "https://www.gov.pl/web/arimr/trwa-realizacja-platnosci-koncowych-doplat-bezposrednich-i-obszarowych-2026"
+    },
+    {
+      "title": "Rejestr Środków Ochrony Roślin – aktualizacja 02.12.2026",
       "url": "https://www.gov.pl/web/rolnictwo/rejestr-rodkow-ochrony-roslin"
     },
     {
-      "title": "Dopłaty do nawozów i paliwa – rozpoczęły się wypłaty",
-      "url": "https://www.gov.pl/web/arimr/doplaty-do-nawozow-i-paliwa--rozpoczely-sie-wyplaty"
+      "title": "Zasady sprzedaży środków ochrony roślin dla profesjonalistów",
+      "url": "https://www.gov.pl/web/piorin/zasady-sprzedazy-sor-dla-pro"
     },
     {
-      "title": "Dopłaty 2026: 12,35 mld zł zaliczek, płatności końcowe od 1 grudnia",
-      "url": "https://www.gov.pl/web/arimr/doplaty-2026-1235-mld-zl-wyplacone-w-ramach-zaliczek-od-1-grudnia-realizujemy-platnosci-koncowe"
-    },
-    {
-      "title": "Ceny nawozów NPK na koniec listopada",
-      "url": "https://www.farmer.pl/produkcja-roslinna/nawozy/ceny-nawozow-npk-na-koniec-listopada-sprawdzilismy-o-ile-podrozaly,187777.html"
-    },
-    {
-      "title": "Bez kar do 2029 r. Senat przyjął ustawę o ewidencji ŚOR",
-      "url": "https://www.farmer.pl/produkcja-roslinna/ochrona-roslin/bez-kar-do-2029-r-senat-przyjal-ustawe-rolnicy-zyskaja-wiecej-czasu,187750.html"
+      "title": "Herbicydy w integrowanej produkcji. Dane IOR–PIB",
+      "url": "https://agroprofil.pl/wiadomosci/uprawa/nawet-co-trzeci-herbicyd-nie-jest-rekomendowany-do-integrowanej-produkcji-eksperci-podaja-liczby/"
     }
   ]
 }
