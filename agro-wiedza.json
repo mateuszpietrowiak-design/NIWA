@@ -1,114 +1,139 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-14",
   "weekEmpty": false,
-  "note": "Przegląd nie zastępuje lokalnego doradztwa, badań gleby, aktualnych etykiet śor ani indywidualnych decyzji ARiMR.",
+  "note": "Przegląd cotygodniowy nie zastępuje lokalnej oceny stanu upraw, badań gleby, ewidencji gospodarstwa ani decyzji doradcy.",
   "headlines": [
     {
       "grade": "A",
-      "text": "ARiMR wypłaca dopłaty do nawozów mineralnych i paliwa – do 4 grudnia prawie 287 mln zł na kontach rolników, decyzje dostępne w Portalu Rolnika.",
-      "source": "ARiMR"
+      "text": "Od 11 grudnia 2026 r. nie wolno już stosować ani przechowywać herbicydów z flufenacetem – termin zużycia zapasów minął 10 grudnia; sprawdź magazyn i zutylizuj pozostałości zgodnie z przepisami.",
+      "source": "WIORiN Opole / MRiRW"
     },
     {
       "grade": "A",
-      "text": "Trwają płatności końcowe dopłat bezpośrednich i obszarowych 2026 – od 1 grudnia kolejne przelewy po zaliczkach.",
+      "text": "ARiMR od 1 grudnia 2026 r. realizuje wypłaty płatności końcowych za kampanię 2026 oraz kontynuuje przelewy dopłat do nawozów mineralnych i paliwa rolniczego.",
       "source": "ARiMR"
     },
     {
       "grade": "B",
-      "text": "Rejestr środków ochrony roślin zaktualizowany 1-2 grudnia 2026 – warto sprawdzić przed planowaniem zabiegów wiosennych.",
-      "source": "MRiRW"
+      "text": "W połowie grudnia pszenica konsumpcyjna w skupach sięga 850-1030 zł/t, rzepak waha się około 2250-2500 zł/t przy spadkach u części odbiorców, a nawozy azotowe drożeją przez wysokie ceny gazu.",
+      "source": "raporty rynkowe 11-12.12.2026"
     },
     {
       "grade": "B",
-      "text": "Według IOR-PIB ok. 32% herbicydów z rejestru nie jest rekomendowanych do integrowanej produkcji – sprawdzać wykazy IP przed zabiegiem.",
-      "source": "IOR-PIB"
+      "text": "MRiRW zaprezentowało pilotaż bezpłatnego narzędzia do elektronicznej ewidencji zabiegów środkami ochrony roślin w Portalu Rolnika; obowiązek pełnej formy elektronicznej od 2027 r. z okresem przejściowym.",
+      "source": "MRiRW"
     },
     {
       "grade": "C",
-      "text": "Termin zużycia zapasów środków z flufenacetem upływa 10 grudnia 2026 – kontrola magazynu i utylizacja zalecana.",
-      "source": "MRiRW/PIORiN"
+      "text": "IUNG-PIB uczestniczył w Pierwszym Polskim Agro Hackathonie (30.11-1.12) wspierając rozwiązania cyfrowe i precyzyjne dla rolnictwa.",
+      "source": "IUNG-PIB"
     }
   ],
   "fertilization": [
     {
-      "text": "ARiMR kontynuuje wypłaty rekompensat za nawozy zakupione w okresie marzec-sierpień 2026; średnie kwoty ok. 3 tys. zł, limit 500 zł/ha."
+      "text": "Ceny nawozów azotowych rosną z powodu wysokich cen gazu w Europie; eksperci ostrzegają przed tańszym importem o niepewnym składzie.",
+      "source": "raport rynkowy 11.12.2026"
     },
     {
-      "text": "Ceny nawozów azotowych i NPK pozostają wysokie pod koniec listopada – saletra ok. 2500-2700 zł/t, Polifoska 6 ok. 3100-3200 zł/t; rolnicy wstrzymują zakupy."
+      "text": "ARiMR wypłaca dopłaty do zakupionych nawozów mineralnych (średnio ok. 3 tys. zł na beneficjenta) – decyzje dostępne w Portalu Rolnika.",
+      "source": "ARiMR"
     }
   ],
-  "soil": [
-    {
-      "text": "Wapnowanie możliwe zimą przy odpowiedniej pogodzie (gleba nie zamarznięta, bez śniegu i nadmiernej wilgoci) – okno pogodowe w grudniu może pozwolić na regulację odczynu."
-    }
-  ],
+  "soil": [],
   "protection": [
     {
-      "text": "Od 2027 r. obowiązek elektronicznej ewidencji zabiegów śor dla profesjonalistów, z okresem przejściowym do końca 2029 r. bez kar za papier."
+      "text": "Flufenacet (ponad 40 herbicydów) – koniec legalnego stosowania, przechowywania i utylizacji zapasów 10 grudnia 2026 r.; od 11.12. obecność w magazynie grozi sankcjami PIORiN i wpływem na dopłaty.",
+      "source": "WIORiN / MRiRW"
     },
     {
-      "text": "Aktualny rejestr śor MRiRW z 1-2.12.2026 oraz wykazy do IP na platformie IOR-PIB – kluczowe przed sezonem."
+      "text": "Pilotaż darmowego narzędzia MRiRW do elektronicznej ewidencji ŚOR; docelowo obowiązek od 2027 r., z możliwością papieru w okresie przejściowym do 2029 r.",
+      "source": "MRiRW"
     }
   ],
   "subsidies": [
     {
-      "text": "Płatności końcowe WPR 2026 ruszyły 1 grudnia; łącznie z zaliczkami już ponad 12 mld zł przekazane."
+      "text": "Od 1 grudnia ARiMR wypłaca płatności końcowe dopłat bezpośrednich i obszarowych za 2026; wcześniej wypłacono ok. 12,45 mld zł zaliczek.",
+      "source": "ARiMR"
     },
     {
-      "text": "Dopłaty do nawozów i paliwa: większość pozostałych środków (ok. 550 mln zł) planowana w grudniu."
+      "text": "Trwają wypłaty dopłat do nawozów i paliwa (już setki mln zł); część spraw może się przeciągnąć do stycznia 2027 – sprawdź aktualny numer konta.",
+      "source": "ARiMR"
+    },
+    {
+      "text": "Nabór na promocję żywności w systemach jakości przedłużony do 22 grudnia 2026 r. (budżet ok. 147 mln zł).",
+      "source": "ARiMR / media branżowe"
     }
   ],
-  "tech": [],
-  "economy": [
+  "tech": [
     {
-      "text": "Ceny pszenicy konsumpcyjnej w skupach ok. 950-1000 zł/t, rzepaku 2300-2500 zł/t; lekkie wzrosty pod koniec listopada/początek grudnia."
+      "text": "Bezpłatne narzędzie MRiRW/ARiMR do e-ewidencji zabiegów ŚOR w Portalu Rolnika – pilotaż dostępny, pełna wersja przed 2027 r.",
+      "source": "MRiRW"
     },
     {
-      "text": "Kukurydza sucha ok. 900-940 zł/t, mokra niżej; zbiory w niektórych regionach jeszcze trwają."
+      "text": "IUNG-PIB wspierał Agro Hackathon pod kątem rozwiązań cyfrowych, gleboznawczych i precyzyjnych dla praktyki rolniczej.",
+      "source": "IUNG-PIB"
+    }
+  ],
+  "economy": [
+    {
+      "text": "Pszenica konsumpcyjna 850-1030 zł/t (średnio ok. 935 zł), paszowa 800-980 zł/t; kukurydza sucha 860-990 zł/t; różnice między skupami sięgają dziesiątek zł/t.",
+      "source": "raport 11.12.2026"
+    },
+    {
+      "text": "Rzepak w krajowych skupach 2250-2500 zł/t z wahaniami i spadkami u części firm mimo odbicia na MATIF.",
+      "source": "raport 11.12.2026"
+    },
+    {
+      "text": "Nawozy drożeją; paliwa wykazują lekką tendencję spadkową.",
+      "source": "raport rynkowy"
     }
   ],
   "doNow": [
     {
-      "text": "Sprawdzić decyzje o dopłatach do nawozów/paliwa i dopłatach końcowych w Portalu Rolnika oraz status rachunku bankowego."
+      "text": "Sprawdź magazyn ŚOR pod kątem flufenacetu i zorganizuj legalną utylizację pozostałości – od 11.12.2026 przechowywanie jest zakazane."
     },
     {
-      "text": "Przejrzeć magazyn śor pod kątem flufenacetu i innych wycofanych – zużyć lub utylizować do 10.12.2026."
+      "text": "Zaloguj się do Portalu Rolnika i sprawdź status wypłat końcowych dopłat oraz dopłat do nawozów/paliwa; zaktualizuj numer rachunku bankowego."
     },
     {
-      "text": "Przy sprzyjającej pogodzie rozważyć wapnowanie na kwaśnych stanowiskach pod zboża i rzepak."
+      "text": "Porównaj oferty skupu zbóż i rzepaku – różnice cenowe są znaczące; monitoruj ceny nawozów przed wiosennymi zakupami."
     }
   ],
   "watch": [
     {
-      "text": "Dalsze wypłaty ARiMR i ewentualne korekty stawek ekoschematów 2026."
+      "text": "Dalsze zmiany cen zbóż, rzepaku i nawozów oraz wpływ pogody (oblodzenie/śnieg na Dolnym Śląsku) na dostępność dróg i prace polowe."
     },
     {
-      "text": "Zmiany w rejestrze śor i wykazy IP przed wiosennymi zabiegami w zbożach, rzepaku i kukurydzy."
+      "text": "Kompletna wersja narzędzia e-ewidencji ŚOR i ewentualne nowe komunikaty PIORiN/MRiRW o substancjach czynnych."
     },
     {
-      "text": "Ceny nawozów i zbóż w grudniu – wpływ na plany zakupów i sprzedaży."
+      "text": "Terminy zakończenia wypłat ARiMR i ewentualne dodatkowe nabory lub zmiany w ekoschematach/WPR."
     }
   ],
   "sources": [
     {
-      "title": "Prawie 287 mln zł dopłat do nawozów i paliwa na kontach rolników",
-      "url": "https://www.gov.pl/web/arimr/prawie-287-mln-zl-doplat-do-nawozow-i-paliwa-na-kontach-rolnikow"
+      "title": "Dopłaty 2026: Rozpoczęły się wypłaty płatności końcowych – ARiMR",
+      "url": "https://www.gov.pl/web/arimr/doplaty-2026-rozpoczely-sie-wyplaty-platnosci-koncowych"
     },
     {
-      "title": "Trwa realizacja płatności końcowych dopłat bezpośrednich i obszarowych 2026",
-      "url": "https://www.gov.pl/web/arimr/trwa-realizacja-platnosci-koncowych-doplat-bezposrednich-i-obszarowych-2026"
+      "title": "Wycofanie z obrotu i stosowania flufenacetu – WIORiN Opole",
+      "url": "https://www.gov.pl/web/wiorin-opole/wycofanie-z-obrotu-i-stosowania-flufenacetu"
     },
     {
-      "title": "Rejestr Środków Ochrony Roślin – aktualizacja 02.12.2026",
-      "url": "https://www.gov.pl/web/rolnictwo/rejestr-rodkow-ochrony-roslin"
+      "title": "Pszenica drożeje, rzepak traci, nawozy idą w górę: raport 11 grudnia",
+      "url": "https://agroinfo.pl/pszenica-drozeje-rzepak-traci-do-100-zl-na-tonie-nawozy-znow-ida-w-gore-raport-rynkowy-11-grudnia/"
     },
     {
-      "title": "Zasady sprzedaży środków ochrony roślin dla profesjonalistów",
-      "url": "https://www.gov.pl/web/piorin/zasady-sprzedazy-sor-dla-pro"
+      "title": "Ewidencja środków ochrony roślin po nowemu – jest narzędzie",
+      "url": "https://www.agropolska.pl/aktualnosci/ewidencja-srodkow-ochrony-roslin-po-nowemu-jest-narzedzie/"
     },
     {
-      "title": "Herbicydy w integrowanej produkcji. Dane IOR–PIB",
-      "url": "https://agroprofil.pl/wiadomosci/uprawa/nawet-co-trzeci-herbicyd-nie-jest-rekomendowany-do-integrowanej-produkcji-eksperci-podaja-liczby/"
+      "title": "IUNG-PIB na Pierwszym Polskim Agro Hackathonie",
+      "url": "https://www.iung.pl/2026/12/01/nauka-rolnictwo-i-nowe-technologie-iung-pib-na-pierwszym-polskim-agro-hackathonie/"
+    },
+    {
+      "title": "Ponad 40 herbicydów wycofanych. Sprawdź magazyn – AgroFakt",
+      "url": "https://www.agrofakt.pl/ponad-40-herbicydow-wycofanych-sprawdz-czy-masz-je-w-magazynie/"
     }
   ]
 }
